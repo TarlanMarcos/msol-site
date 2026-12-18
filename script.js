@@ -57,14 +57,14 @@ if (contactForm) {
       'industrial': 'Industrial'
     }[service] || service;
 
-    let msg = `Olá! Recebi uma nova solicitação de orçamento pelo site:\n\n`;
+    let msg = `Olá! Gostaria de solicitar um orçamento pelo site.\n\n`;
     msg += `*Nome:* ${name}\n`;
     if (email) msg += `*E-mail:* ${email}\n`;
     if (phone) msg += `*Telefone/WhatsApp:* ${phone}\n`;
     if (service) msg += `*Tipo de projeto:* ${serviceText}\n`;
     if (message) msg += `*Mensagem:* ${message}\n`;
 
-    const whatsappNumber = '5546920003297'; // (46) 92000-3297
+    const whatsappNumber = '5546999014044'; // (46) 9 9901-4044
     const encodedMsg = encodeURIComponent(msg);
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMsg}`;
 
